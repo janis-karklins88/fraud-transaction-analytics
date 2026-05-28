@@ -67,8 +67,6 @@ F1 score:  0.871
 ROC AUC:   0.993
 ```
 
-Logistic Regression catches many fraud cases but produces many false positives.
-
 ![Random Forest Confusion Matrix](docs/images/random-forest-confusion-matrix.png)
 
 ### Key Findings
